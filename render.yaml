@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: whatsbot-server
+    env: docker
+    plan: free
+    dockerfilePath: server/Dockerfile
+  - type: web
+    name: whatsbot-frontend
+    env: docker
+    plan: free
+    dockerfilePath: frontend/Dockerfile

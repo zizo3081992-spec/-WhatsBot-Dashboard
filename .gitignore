@@ -1,0 +1,11 @@
+node_modules/
+server/node_modules/
+frontend/node_modules/
+.env
+*.log
+.DS_Store
+
+# تجاهل مجلد النقل الاحتياطي للملفات الجذرية الغريبة
+/backup_root_files/
+
+/server/.wwebjs_auth/

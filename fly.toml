@@ -1,0 +1,9 @@
+app = "whatsbot-server"
+kill_signal = "SIGINT"
+kill_timeout = 10
+
+[build]
+  dockerfile = "server/Dockerfile"
+
+[env]
+  PORT = "5000"
